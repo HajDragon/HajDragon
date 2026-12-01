@@ -45,16 +45,6 @@ Tools:             Git, GitHub Actions (CI/CD), Docker, npm, pip, composer
 Practices:         Testing, version control, documentation
 ```
  
----
- 
-## Projects
- 
-* **[ATOM-GPT](https://github.com/HajDragon/ATOM-GPT)**: my own custom GPT model, built for specific tasks and interactions.
-* **[Laravel Instagram Clone](https://github.com/HajDragon/laravel-instagram-clone)**: a social media platform clone built with Laravel, showcasing web application development and backend API creation.
-* **[Nastiia's Gallery](https://github.com/HajDragon/Nasiias-Gallery-Main)**: a gallery web app with a CI/CD pipeline and a structured Git branching workflow.
-* **[External DX11 Screen Overlay](https://github.com/HajDragon/External_Overlay)**: an overlay for visualizing objects on screen using DX11.
----
- 
 ## GitHub Stats
  
 <div align="center">
