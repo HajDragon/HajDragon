@@ -78,9 +78,6 @@ Practices:         Testing, version control, documentation
 Donations help me continue creating open-source projects:
  
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/HajDragon)
+[Support me on Ko-fi](https://ko-fi.com/hajdragon)
  
-<div align="center">
-From [HajDragon](https://github.com/HajDragon)
- 
-</div>
- 
+
