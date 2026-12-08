@@ -46,14 +46,14 @@ Practices:         Testing, version control, documentation
 ## GitHub Stats
  
 <div align="center">
-![Profile details](profile-summary-card-output/radical/0-profile-details.svg)
+<img src="profile-summary-card-output/radical/0-profile-details.svg" alt="Profile details">
  
-![Stats](profile-summary-card-output/radical/3-stats.svg)
+<img src="profile-summary-card-output/radical/3-stats.svg" alt="Stats">
  
-![Repos per language](profile-summary-card-output/radical/1-repos-per-language.svg)
-![Most commit language](profile-summary-card-output/radical/2-most-commit-language.svg)
+<img src="profile-summary-card-output/radical/1-repos-per-language.svg" alt="Repos per language">
+<img src="profile-summary-card-output/radical/2-most-commit-language.svg" alt="Most commit language">
  
-![Productive time](profile-summary-card-output/radical/4-productive-time.svg)
+<img src="profile-summary-card-output/radical/4-productive-time.svg" alt="Productive time">
  
 </div>
 ---
