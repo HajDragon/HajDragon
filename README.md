@@ -27,11 +27,9 @@ I'm a software developer based in the Netherlands, passionate about building rob
  
 ## What I've Been Up To Lately
  
-- **Zorg op Afstand (Summa Experience Lab):** built a Home Assistant dashboard for a remote-care training setup. Nursing students act out medical scenarios in a *zorgruimte*, while a *controlekamer* monitors them and dispatches help. I piloted it with a teacher and students, processed their feedback (like modular cards), demoed it to teachers and the team, and wrote the READMEs for teachers, admins and developers.
-- **Nastiia's Gallery:** a web project with a proper workflow behind it: a CI/CD pipeline, a `feat → Dev → master` branch strategy, PR reviews and a documented version control approach.
-- **Testing in Python:** wrote a shopping cart calculator to practise systematic software testing and turn test results into concrete improvement proposals.
-- **Design process:** worked through a full design cycle (requirements, lo-fi, hi-fi, build, test) for a makeup store web project.
-- **AI-assisted development:** exploring coding agents like opencode and Copilot to speed up prototyping without losing control of the code.
+- **[Siftium Launcher](https://github.com/HajDragon/Siftium-Launcher):** a Minecraft launcher in C++ with a liquid glass interface. It manages instances with mods and modpacks from Modrinth and CurseForge, and can also create, run and share vanilla or modded servers, with a free playit.gg tunnel so friends can join without port forwarding.
+- **[Liberty](https://github.com/HajDragon/liberty):** a portable local web development stack for Windows, built with Rust and Tauri. Nginx, PHP 8.0 to 8.6 and MySQL with `.test` sites and HTTPS, a database editor, and Laravel tools for health checks, Vite, queues, migrations and caught mail.
+- **[Mjolnir](https://github.com/HajDragon/mjolnir-mod):** a Fabric mod for Minecraft 26.2 that adds a throwable hammer. It returns to you, calls down lightning on a hit, and can never be lost. Modelled in Blockbench, released as v1.0.0.
 ---
  
 ## Skills & Technologies
