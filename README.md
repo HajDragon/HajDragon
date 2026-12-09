@@ -23,9 +23,7 @@
   <img src="https://www.gitskins.com/api/section/metro-log?username=hajdragon&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<a href="https://github.com/hajdragon">GitHub</a>
 
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hajdragon">GitSkins</a></sub>
  
 ## How to Reach Me
  
