@@ -3,7 +3,17 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ##  About Me
-- 💡 <em> I'm a software development student based in the Netherlands who likes building things I can actually use, from game mods to developer tools..</em>
+
+I'm a software development student from the Netherlands who likes building things I can actually use, from game mods to developer tools.
+
+###  What I'm building
+- **[Siftium Launcher](https://github.com/HajDragon/Siftium-Launcher)**: a Minecraft launcher with a liquid glass interface that can also create, run and share servers
+- **[Liberty](https://github.com/HajDragon/liberty)**: a portable local web development stack for Windows (Nginx, PHP, MySQL and Laravel tools)
+- **[Mjolnir](https://github.com/HajDragon/mjolnir-mod)**: a Fabric mod that adds a throwable, returning hammer with lightning
+- **[Home Assistant at Summa](https://github.com/HajDragon/HomeassistentSumma)**: smart technology for remote care, part of my internship
+
+###  What I enjoy
+ Games and modding ·  Tools that make development easier ·  IoT ·  AI projects · Web Development
 
 ##  GitHub Stats & Trophies
 <p align="center">
